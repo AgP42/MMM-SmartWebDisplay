@@ -63,6 +63,7 @@ iframeLoad: function() {
 	iframe.width = this.config.width;
 	iframe.height = this.config.height;
 	iframe.scrolling = this.config.scrolling;
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
 	iframe.src = this.urlToDisplay; 
 	
     return iframe;
@@ -396,6 +397,7 @@ getDom: function() {
 	iframe.width = this.config.width;
 	iframe.height = this.config.height;
 	iframe.scrolling = this.config.scrolling;
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
 	
 	iframe.src = this.urlToDisplay; 
 	wrapper.appendChild(iframe);//request the iFrame to be displayed
